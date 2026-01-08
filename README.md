@@ -92,8 +92,4 @@ Developing high-end applications comes with complex hurdles. Here is how we solv
     # Then start individual services in separate terminals
     ```
 
-See [HOW_TO_RUN.md](./HOW_TO_RUN.md) for detailed start-up scripts for every service.
-
 ---
-
-**Built with ❤️ for the Singh Shop Architecture**
