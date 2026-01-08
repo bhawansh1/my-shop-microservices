@@ -1,8 +1,7 @@
-# 🇮🇳 Singh Shop: Next-Gen AI Microservices E-Commerce
+# Singh Shop: Next-Gen AI Microservices E-Commerce
 
 **Singh Shop** is a premium, AI-powered e-commerce platform demonstrating the evolution from a monolithic architecture to a scalable, event-driven microservices ecosystem using Kafka.
 
-![Singh Shop Logo](./1-without-microservices/frontend/public/logo.png)
 
 ## 🚀 Project Overview
 
