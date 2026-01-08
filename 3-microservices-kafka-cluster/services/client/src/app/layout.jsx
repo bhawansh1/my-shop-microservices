@@ -1,10 +1,9 @@
-"use client";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Image from "next/image";
 import Link from "next/link";
 import { Bell, House, ShoppingCart } from "lucide-react";
-import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
+import Providers from "@/components/Providers";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -15,21 +14,26 @@ const geistMono = Geist_Mono({
   variable: "--font-geist-mono",
   subsets: ["latin"],
 });
+export const metadata = {
+  title: "Singh Shop | AI-Powered Premium Shopping",
+  description: "Experience the future of shopping with Singh Shop",
+};
+
 
 
 export default function RootLayout({ children }) {
-  const queryClient = new QueryClient();
   return (
     <html lang="en">
-      <QueryClientProvider client={queryClient}>
-        <body
-          className={`${geistSans.variable} ${geistMono.variable} antialiased max-w-7xl mx-auto px-16 lg:px-0`}
-        >
+      <body
+        suppressHydrationWarning={true}
+        className={`${geistSans.variable} ${geistMono.variable} antialiased max-w-7xl mx-auto px-16 lg:px-0`}
+      >
+        <Providers>
           <nav className="flex justify-between items-center py-4 mb-8">
             <div className="flex items-center gap-4">
-              <Image src="/logo.png" alt="logo" width={50} height={50} />
-              <Link href="/" className="text-2xl font-black">
-                Lama Shop
+              <Image src="/logo.png" alt="logo" width={50} height={50} className="invert-0 dark:invert" />
+              <Link href="/" className="text-2xl font-black text-primary tracking-tighter">
+                Singh Shop
               </Link>
             </div>
             <div className="flex items-center gap-6">
@@ -46,8 +50,8 @@ export default function RootLayout({ children }) {
             </div>
           </nav>
           {children}
-        </body>
-      </QueryClientProvider>
+        </Providers>
+      </body>
     </html>
   );
 }

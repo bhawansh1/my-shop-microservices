@@ -1,4 +1,10 @@
 services:
+  product-service:
+    build: ../product-service
+    ports:
+      - "8004:8004"
+    networks:
+      - kafka-network
   kafka:
     image: bitnami/kafka:latest
     container_name: kafka

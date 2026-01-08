@@ -1,5 +1,20 @@
 @import "tailwindcss";
 
+:root {
+  --background: #0a0a0a;
+  --foreground: #ededed;
+  --primary: #d4af37;
+  /* Gold */
+  --primary-foreground: #000000;
+  --card: #171717;
+  --card-foreground: #ededed;
+  --muted: #262626;
+  --muted-foreground: #a3a3a3;
+  --border: #333333;
+}
+
 body {
+  color: var(--foreground);
+  background: var(--background);
   font-family: Arial, Helvetica, sans-serif;
 }
